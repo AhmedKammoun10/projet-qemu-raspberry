@@ -10,7 +10,6 @@ Ce projet permet de faire fonctionner un Raspberry Pi virtuel sur votre ordinate
 
 ## Auteurs
 - Ahmed KAMMOUN
-- Ismail REBAI
 
 ## Année
 2025-2026
