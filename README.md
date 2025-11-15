@@ -1,7 +1,12 @@
-# Projet QEMU - Émulation Raspberry Pi
+# Projet QEMU - Raspberry Pi
 
 ## Description
-Émulation d'un Raspberry Pi avec QEMU et test de modèles IA.
+Ce projet permet de faire fonctionner un Raspberry Pi virtuel sur votre ordinateur.
+
+## Démarrage rapide
+1. Installer les outils : `./scripts/install.sh`
+2. Configurer : `./scripts/setup.sh`
+3. Lancer : `./scripts/launch.sh`
 
 ## Auteurs
 - Ahmed KAMMOUN
