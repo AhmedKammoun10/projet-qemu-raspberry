@@ -1,0 +1,14 @@
+# Fichiers image volumineux
+*.img
+*.xz
+*.img.xz
+
+# Dossiers système
+/mnt/
+/dev/
+
+# Fichiers temporaires
+.DS_Store
+*.tmp
+*.log
+
