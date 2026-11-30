@@ -35,20 +35,20 @@
 ## 🖼️ Captures d'écran :
 
 ### Démarrage de QEMU
-![QEMU démarrage](qemu-fonctionnel1.jpg)
+![QEMU démarrage](captures/qemu/qemu-fonctionnel1.jpg.png)
 *Écran de boot de QEMU - Initialisation du système*
 
-![QEMU interface](qemu-fonctionnel2.jpg)
+![QEMU interface](captures/qemu/qemu-fonctionnel2.jpg.png)
 *Interface de QEMU en fonctionnement - Machine virtuelle active*
 
-![QEMU Raspberry Pi](qemu-fonctionnel3.jpg)
+![QEMU Raspberry Pi](captures/qemu/qemu-fonctionnel3.jpg.png)
 *Raspberry Pi OS démarré dans QEMU - Système opérationnel*
 
 ### Tests YOLOv8
-![Test YOLOv8 - Détection](test-yolo-reussi1.jpg)
+![Test YOLOv8 - Détection](captures/yolo/test-yolo-reussi1.jpg.png)
 *Détection d'objets avec YOLOv8n - Modèle en action*
 
-![Test YOLOv8 - Résultats](test-yolo-reussi2.jpg)
+![Test YOLOv8 - Résultats](captures/yolo/test-yolo-reussi2.jpg.png)
 *Résultats de la détection YOLOv8 - Analyse des objets détectés*
 
 ## 📈 Résultats détaillés :
